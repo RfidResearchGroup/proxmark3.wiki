@@ -2,7 +2,9 @@
 Rdv4.0 has support for an extra serial like serial2bluetooth via the FPC connector. One important step is to have the proxmark3 client compiled for android. Many has tried (proxdroid) and other choose to build a app and replace the pm3 client (project walrus). The [offical proxmark3 wiki](https://github.com/Proxmark/proxmark3/wiki/android) has a great page about different ports.
 We also recommend reading [proxmark forum - android section](http://www.proxmark.org/forum/viewforum.php?id=38)
 
-Luckily for us, @bogito has success in doing this by using termux.
+Luckily for us, **@bogito** has success in doing this by using termux.
+
+***
 
 Follow these steps to compile the rdv40 fork in termux:
 
