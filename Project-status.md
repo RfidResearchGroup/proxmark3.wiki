@@ -1,19 +1,24 @@
 This is a fork of _iceman fork_ of the Proxmark3 project, mainly focused to bring new support for the latest revision 4 of Proxmark3 device from Rfid Research Group (RRG), designed by Proxgrind.  Proxmark3 RDV4.
 
-Iceman is currently in the process of:
+Iceman is currently in the process of software improvements:
 
-*     Looking at getting the FPC communications working with BLE/Battery Addon.   _One-way is working_.
-*     Looking at getting the device to communicate with sim module in a standalone mode. 
-*     Looking at oversampling the ADC to get 10bit resolution by removing quantization effects. _Successful_
-*     Looking at adding NDEF protocol parser.  _Successful_
-*     Improving the LF signal demodulation.
-*     Adding support for FeliCa.
-*     Improving Mifare Classic key recovery with using device onboard flash memory. _Successful_
-*     Improving iClass key recovery with using device onboard flash memory.
+* Looking at getting the FPC communications working with BLE/Battery Addon.   _One-way is working_.
+* Looking at getting the device to communicate with sim module in a standalone mode. 
+* Looking at oversampling the ADC to get 10bit resolution by removing quantization effects. _Successful_
+* Looking at adding NDEF protocol parser.  _Successful_
+* Improving the LF signal demodulation.
+* Adding support for FeliCa.
+* Improving Mifare Classic key recovery with using device onboard flash memory. _Successful_
+* Improving iClass key recovery with using device onboard flash memory.
 
 Further ideas like
-*     Emulating a smart card with sim module 
-    
+* Emulating a smart card with sim module 
+* Project Walrus support
+ 
+Further hardware improvements like
+* BLE / Battery addon
+* Better LF antennas
+* Long range antennas
 
 
 
