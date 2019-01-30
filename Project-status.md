@@ -14,7 +14,10 @@ Iceman is currently in the process of software improvements:
 Further ideas like
 * Emulating a smart card with sim module 
 * Project Walrus support
- 
+* Improving ISO14443a Anticollision - Select multiple tags
+* Improving ISO14443a Anticollision - fuzzing  _started not verified finished_
+* Implement a spiFFS - filesystem
+
 Further hardware improvements like
 * BLE / Battery addon
 * Better LF antennas
