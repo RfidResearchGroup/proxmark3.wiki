@@ -1,6 +1,7 @@
-This is a fork of _iceman fork_ of the Proxmark3 project, mainly focused to bring new support for the latest revision 4 of Proxmark3 device from Rfid Research Group (RRG), designed by Proxgrind.  Proxmark3 RDV4.
+## Proxmark3 RDV4
+This is a fork of _iceman fork_ of the Proxmark3 project, mainly focused to bring new support for the latest revision 4 of Proxmark3 device from Rfid Research Group (RRG), designed by Proxgrind.
 
-Iceman is currently in the process of software improvements:
+### Iceman is currently in the process of software improvements:
 
 * Looking at getting the FPC communications working with BLE/Battery Addon.   _One-way is working_.
 * Looking at getting the device to communicate with sim module in a standalone mode. 
@@ -11,14 +12,14 @@ Iceman is currently in the process of software improvements:
 * Improving Mifare Classic key recovery with using device onboard flash memory. _Successful_
 * Improving iClass key recovery with using device onboard flash memory.
 
-Further ideas like
+### Further ideas like
 * Emulating a smart card with sim module 
 * Project Walrus support
 * Improving ISO14443a Anticollision - Select multiple tags
 * Improving ISO14443a Anticollision - fuzzing  _started not verified finished_
 * Implement a spiFFS - filesystem
 
-Further hardware improvements like
+### Further hardware improvements like
 * BLE / Battery addon
 * Better LF antennas
 * Long range antennas
