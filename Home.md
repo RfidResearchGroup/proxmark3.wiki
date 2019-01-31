@@ -1,4 +1,10 @@
-# Welcome to the proxmark3 rdv4.0 wiki!
+# Proxmark3 rdv4.0 wiki
+
+_First rule of proxmarking_   **read the datasheets**
+
+_Second rule of proxmarking_    **search the forum**
+
+_Third rule of proxmarking_       **learning is hard,  real hard**
 
 
 First read the official proxmark3 wiki,   https://github.com/Proxmark/proxmark3/wiki
