@@ -1,3 +1,1 @@
-
-***
-_Sharing is caring!_
+_"Learn the tools of the trade the hard way"_ **+Fravia**
