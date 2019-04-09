@@ -49,5 +49,5 @@ PM3 Evo - has a different led/button pin assignment.  It tends to be messed up.
 
 
 
-_Share the love!_
+_Sharing is caring!_
 _iceman (2019)_
