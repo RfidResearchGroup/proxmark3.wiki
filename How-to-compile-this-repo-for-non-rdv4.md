@@ -22,6 +22,27 @@ make PLATFORM=PM3EASY
 PLATFORM=PM3EASY
 ```
 
+```
++--------------------------------------------------------+
+| PLATFORM      | DESCRIPTION                            |
++--------------------------------------------------------+
+| PM3RDV4 (def) | Proxmark3 rdv4      with AT91SAM7S512  |
++--------------------------------------------------------+
+| PM3RDV4FPC    | Proxmark3 rdv4+FPC     (experimental)  |
++--------------------------------------------------------+
+| PM3EVO        | Proxmark3 EVO       with AT91SAM7S512  |
++--------------------------------------------------------+
+| PM3EASY       | Proxmark3 rdv3 Easy with AT91SAM7S256  |
++--------------------------------------------------------+
+| PM3RDV2       | Proxmark3 rdv2      with AT91SAM7S512  |
++--------------------------------------------------------+
+| PM3OLD256     | Proxmark3 V1        with AT91SAM7S256  |
++--------------------------------------------------------+
+| PM3OLD512     | Proxmark3 V1        with AT91SAM7S512  |
++--------------------------------------------------------+
+```
+
+
 ### Known issues
 256kb Arm chip devices.  The compiled firmware image from this repo may/will be too large for your device. 
 PM3 Evo - has a different led/button pin assignment.  It tends to be messed up.
