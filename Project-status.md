@@ -11,6 +11,8 @@ This is a fork of _iceman fork_ of the Proxmark3 project, mainly focused to brin
 * Adding support for FeliCa.
 * <strike>Improving Mifare Classic key recovery with using device onboard flash memory.</strike> _Successful_
 * Improving iClass key recovery with using device onboard flash memory.
+* Improving LF HITAG2 code to use ADC path
+* Implement HITAG2 known attacks
 
 ### Further ideas like
 * Emulating a smart card with sim module 
