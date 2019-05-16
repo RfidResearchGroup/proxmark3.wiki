@@ -15,10 +15,13 @@ built-in battery can support stand along mode, off-line sniffing, off-line readi
 
 ### Parameters
 
-(1) Battery capacity:	 400 mAh
-(2) Standby time: 3.5h@StandBy; 2.9h@LF-On; 50min@HF-On;
-(3) Charging Current: 200mA (Plug in USB Default Charging)
-(4) Charging time: 2.5h
-(5) Bluetooth power: 4dBm, -85 dBm@2Mbps
-(6) Bluetooth distance: 6m (depending on the environment and device orientation)
-(7) Size and weight: 54.4mm*29.4mm*13.5mm 24g
+1. Battery capacity:  **400 mAh**
+2. Standby time:
+   * **3.5h** @ standby
+   * **2.9h** @ LF-on
+   * **50min** @ HF-on;
+3. Charging Current: **200mA** (Plug in USB Default Charging)
+4. Charging time: **2.5h**
+5. Bluetooth power: **4dBm**, -85 dBm@2Mbps
+6. Bluetooth distance: **6m** (depending on the environment and device orientation)
+7. Size and weight: **54.4mm** * **29.4mm** * **13.5mm**  **24g**
