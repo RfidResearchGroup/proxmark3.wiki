@@ -3,7 +3,7 @@ This is a fork of _iceman fork_ of the Proxmark3 project, mainly focused to brin
 
 ### Iceman is currently in the process of software improvements:
 
-* Looking at getting the FPC communications working with BLE/Battery Addon.   _One-way is working_.
+* <strike>Looking at getting the FPC communications working with BLE/Battery Addon.</strike> _Successful_
 * Looking at getting the device to communicate with sim module in a standalone mode. 
 * Looking at oversampling the ADC to get 10bit resolution by removing quantization effects. _Successful_
 * <strike>Looking at adding NDEF protocol parser.</strike>  _Successful_
@@ -22,7 +22,7 @@ This is a fork of _iceman fork_ of the Proxmark3 project, mainly focused to brin
 * Implement a spiFFS - filesystem
 
 ### Further hardware improvements like
-* BLE / Battery addon
+* <strike>BL / Battery addon </strike>
 * <strike>Better LF antennas </strike> 
 * Long range antennas
 
