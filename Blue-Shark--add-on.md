@@ -1,4 +1,5 @@
-
+## Add-on manual.
+[Bluetooth / battery add-on "blue shark" manual](https://github.com/RfidResearchGroup/proxmark3/blob/master/doc/bt_manual_v10.md)
 
 ### FEATURES 
 
