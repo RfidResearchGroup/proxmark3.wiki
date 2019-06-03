@@ -7,6 +7,6 @@ You find all technical, features, installation, compilation in it in order for y
 ## Where to buy?
 
 Region
-[US](https://hackerwarehouse.com/product/proxmark3-rdv4-bluetooth-battery-module/)
-[EU](https://lab401.com/products/proxmark-3-rdv4-standalone-kit)
-[ASIA / Oceania](https://sneaktechnology.com/product/proxmark3-rdv4-0-bt-battery-add-on-pre-order/)
+- [US - Hacker warehouse](https://hackerwarehouse.com/product/proxmark3-rdv4-bluetooth-battery-module/)
+- [EU - LAB401](https://lab401.com/products/proxmark-3-rdv4-standalone-kit)
+- [ASIA / Oceania - Sneaktechnology](https://sneaktechnology.com/product/proxmark3-rdv4-0-bt-battery-add-on-pre-order/)
