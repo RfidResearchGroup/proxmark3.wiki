@@ -9,7 +9,7 @@ _Third rule of proxmarking_       **learning is hard and takes time**
 
 _now go and read the following_
 
-   [the readme](https://github.com/RfidResearchGroup/proxmark3/blob/master/README.md)
+   [Readme](https://github.com/RfidResearchGroup/proxmark3/blob/master/README.md)
 
-   [the official proxmark3 wiki](https://github.com/Proxmark/proxmark3/wiki)
+   [Official Proxmark3 wiki](https://github.com/Proxmark/proxmark3/wiki)
 
