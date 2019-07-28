@@ -3,7 +3,7 @@
 [Roadmap](Roadmap)  
 [Standalone mode](Standalone-mode)
 ### Blue shark
-[Blue Shark manual](Blue-Shark)
+[Blue Shark manual](https://github.com/RfidResearchGroup/proxmark3/blob/master/doc/bt_manual_v10.md)
 #### Android Apps
 [Android](Android-client)
 #### JTAG Tools
