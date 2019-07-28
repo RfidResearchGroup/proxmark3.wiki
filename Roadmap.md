@@ -11,7 +11,7 @@ We have created a label called `public roadmap` for issues to keep track of what
 * Improve iClass key recovery with using device onboard flash memory.
 * Improve LF HITAG2 code to use ADC path
 * Implement HITAG2 known attacks
-* Fix reflashing with images > 256k. Current only way is with a JTAG programmer
+* ~~Fix reflashing with images > 256k. Current only way is with a JTAG programmer~~
 * Finish frame [API transition](https://github.com/RfidResearchGroup/proxmark3/blob/master/doc/new_frame_format.md#api-transition) to use `SendCommandNG` everywhere
 * Chase compilation warnings, when aggressively enabled especially with clang (this requires first some Makefile pimp-up to ease the choice of compiler and compilation flags)
 * [in progress] Implement tear-off (cutting abruptly power when an RFID is operating), moebius is on that one...
@@ -24,7 +24,7 @@ We have created a label called `public roadmap` for issues to keep track of what
 * See if compressing raw LF samples would speed up BT communication
 * Refactor `fileutil` out of `loclass` as it's used elsewhere as well
 * HF reader identification: listen to 14a/14b/15/iclass/... reader requests and show what reader supports in its polling sequence
-* Add ECC signature verification to `hf mfu info`
+* ~~Add ECC signature verification to `hf mfu info`~~
 * Investigate if there is some gain moving more code from ARM to Thumb, slurdge started looking at it...
 * Support 14a anticollision to detect several tags
 * Forge collision in 14a simulation to simulate several tags at once
