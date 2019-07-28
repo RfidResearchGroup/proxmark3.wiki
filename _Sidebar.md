@@ -3,7 +3,7 @@
 [Roadmap](Roadmap)  
 [Standalone mode](Standalone-mode)
 ### Blue shark
-[Blue Shark manual](Blue-Shark--add-on)
+[Blue Shark manual](Blue-Shark)
 #### Android Apps
 [Android](Android-client)
 #### JTAG Tools
