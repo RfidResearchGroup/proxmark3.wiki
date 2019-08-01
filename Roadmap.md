@@ -20,7 +20,7 @@ We have created a label called `public roadmap` for issues to keep track of what
 * All HF 15 commands needs a redesign. They are not structured like the rest and e.g. `hf 15 info u` is leaving the HF field on
 * "script run e" is broken on 64b platforms
 * Port HF FPGA improvements from the official repo to this repo
-* Add support for Thinfilm NFC barcodes
+* ~~Add support for Thinfilm NFC barcodes~~
 * See if compressing raw LF samples would speed up BT communication
 * Refactor `fileutil` out of `loclass` as it's used elsewhere as well
 * HF reader identification: listen to 14a/14b/15/iclass/... reader requests and show what reader supports in its polling sequence
