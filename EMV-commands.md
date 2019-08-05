@@ -113,6 +113,8 @@ https://github.com/binaryfoo/emv-bertlv/tree/master/src/main/resources
 
 ## EMV kernels
 
+POS terminal checks card and selects one of EMV kernels and launches it for EMV transaction. Different kernels have different rules to make EMV transaction.
+
 This list from:
 
 EMVco Architecture and General Requirement V2.4 volume A.
