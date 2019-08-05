@@ -6,13 +6,13 @@
 - Get AID by PSE (`emv pse`)
 - Get AID by appliation list (`emv search`)
 - Select application (`emv select`)
-- Format PDOL
+- Format PDOL (look at next part)
 - Execute GPO (`emv gpo` this step and format PDOL)
 - Get records from AFL (`emv readrec`)
 - Make SDA (check records from GPO)
 - Make DDA (`emv challenge` `emv intauth`)
 - Check PIN (`not implemented`)
-- Fill CDOL1 and CDOL2
+- Fill CDOL1 and CDOL2 (look at next part)
 - Execute AC1 (with CDA support) (`emv genac`)
 - Check ARQC (bank part) (`not implemented`)
 - Make ARPC (bank part) (`not implemented`)
@@ -27,7 +27,7 @@
 - Get AID by PSE (`emv pse`)
 - Get AID by appliation list (`emv search`)
 - Select application (`emv select`)
-- Format PDOL
+- Format PDOL (look at next part)
 - Execute GPO (`emv gpo` this step and format PDOL)
 - Get records from AFL (`emv readrec`)
 - Make fDDA (`emv challenge` `emv intauth`)
