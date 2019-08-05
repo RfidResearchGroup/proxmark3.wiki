@@ -86,7 +86,9 @@ roca             Extract public keys and run ROCA test
 All main commands are parts of EMV specification. Commands than not described there:
 
 `emv scan` - scans card and saves all records to json file. Can be executed with or without tags disassembly. 
+
 `emv roca` - extract public keys from cards (part of `emv scan`)
+
 `emv test` - test all crypto code from emv part of proxmark.
 
 ## Useful links:
