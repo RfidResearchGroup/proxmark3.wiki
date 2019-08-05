@@ -36,7 +36,7 @@
 
 ### `not implemented` parts of EMV
 
-It can be implemented, but it needs to know issuer's card keys (usually 3DES) and now this parts can be tested only on special test cards.
+They can be implemented, but it needs to know issuer's card keys (usually 3DES) and now this parts can be tested only on special test cards.
 
 ## Commands
 
@@ -52,7 +52,7 @@ command `emv exec` executes EMV transaction. it have parameters:
     -g, -G, --acgpo      VISA. generate AC from GPO.
     -w, -W, --wired      Send data via contact (iso7816) interface. Contactless interface set by default.
 ```
-It works for VISA(r) and Mastercard(r) transactions. It may work with other EMV payment system's card (and it works in general cases that described in EMV).
+It works for VISA(r) and Mastercard(r) transactions. It may work with other EMV payment system's card (and it works in general cases that is described in EMV).
 
 ### VISA(r) transactions:
 MSD - Magnetic Stripe mode
@@ -82,6 +82,12 @@ test             Crypto logic test.
 list             List ISO7816 history
 roca             Extract public keys and run ROCA test
 ```
+
+All main commands are parts of EMV specification. Commands than not described there:
+
+`emv scan` - scans card and saves all records to json file. Can be executed with or without tags disassembly. 
+`emv roca` - extract public keys from cards (part of `emv scan`)
+`emv test` - test all crypto code from emv part of proxmark.
 
 ## Useful links:
 
