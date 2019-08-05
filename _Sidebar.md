@@ -8,3 +8,5 @@
 [Android](Android-client)
 #### JTAG Tools
 [Tools](Tools)
+#### Commands help
+[EMV](./../EMV-commands)
