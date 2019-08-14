@@ -18,7 +18,7 @@ We have created a label called `public roadmap` for issues to keep track of what
 * External flash signature is using hardcoded RSA params, let's support PEM cert & key files with mbedtls
 * Add a "lf t55xx clone": read t55xx then program another t55xx
 * All HF 15 commands needs a redesign. They are not structured like the rest and e.g. `hf 15 info u` is leaving the HF field on
-* "script run e" is broken on 64b platforms
+* ~~"script run e" is broken on 64b platforms~~ Reveng was broken on != WIN32, fixed.
 * Port HF FPGA improvements from the official repo to this repo
 * ~~Add support for Thinfilm NFC barcodes~~
 * See if compressing raw LF samples would speed up BT communication
