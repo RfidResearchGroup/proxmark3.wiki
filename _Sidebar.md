@@ -9,4 +9,4 @@
 #### JTAG Tools
 [Tools](Tools)
 #### Commands help
-[EMV](EMV-commands)
+[EMV](https://github.com/RfidResearchGroup/proxmark3/blob/master/doc/emv_notes.md)
