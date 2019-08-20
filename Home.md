@@ -1,4 +1,4 @@
-# Proxmark3 RDV4.0
+# Rules of Proxmark3
 
 _First rule of proxmarking_   **read the datasheets**
 
