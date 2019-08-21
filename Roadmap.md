@@ -22,7 +22,7 @@ We have created a label called `public roadmap` for issues to keep track of what
 * Port HF FPGA improvements from the official repo to this repo
 * ~~Add support for Thinfilm NFC barcodes~~
 * See if compressing raw LF samples would speed up BT communication
-* Refactor `fileutil` out of `loclass` as it's used elsewhere as well
+* ~~Refactor `fileutil` out of `loclass` as it's used elsewhere as well~~
 * HF reader identification: listen to 14a/14b/15/iclass/... reader requests and show what reader supports in its polling sequence
 * ~~Add ECC signature verification to `hf mfu info`~~
 * Investigate if there is some gain moving more code from ARM to Thumb, slurdge started looking at it...
