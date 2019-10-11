@@ -13,9 +13,8 @@ We have created a label called `public roadmap` for issues to keep track of what
 * Implement HITAG2 known attacks
 * Finish frame [API transition](https://github.com/RfidResearchGroup/proxmark3/blob/master/doc/new_frame_format.md#api-transition) to use `SendCommandNG` everywhere
 * Chase compilation warnings, when aggressively enabled especially with clang (this requires first some Makefile pimp-up to ease the choice of compiler and compilation flags)
-* [in progress] Implement tear-off (cutting abruptly power when an RFID is operating), moebius is on that one...
+* [in progress] Implement tear-off (cutting abruptly power when an RFID is operating)
 * External flash signature is using hardcoded RSA params, let's support PEM cert & key files with mbedtls
-* Add a "lf t55xx clone": read t55xx then program another t55xx
 * All HF 15 commands needs a redesign. They are not structured like the rest and e.g. `hf 15 info u` is leaving the HF field on
 * Port HF FPGA improvements from the official repo to this repo
 * See if compressing raw LF samples would speed up BT communication
@@ -35,6 +34,7 @@ We have created a label called `public roadmap` for issues to keep track of what
 * ~~Add ECC signature verification to `hf mfu info`~~
 * ~~"script run e" is broken on 64b platforms~~ Reveng was broken on != WIN32, fixed.
 * ~~Add support for Thinfilm NFC barcodes~~
+* ~~Add a "lf t55xx clone": read t55xx then program another t55xx~~
 
 ### Further ideas
 * MITM / Relay attacks using two Proxmark3
