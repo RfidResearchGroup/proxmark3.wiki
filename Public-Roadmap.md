@@ -1,4 +1,4 @@
-# Roadmap
+## Roadmap
 There is a need to have a roadmap,  where people who wants to contribute can get an easy overview of vision and functions that needs some fix'in. 
 
 We have created a label called `public roadmap` for issues to keep track of what we think is great stuff.
