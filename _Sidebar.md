@@ -1,6 +1,8 @@
 ### RRG / Iceman Proxmark3
 [Home](Home)  
-[Roadmap](Roadmap)  
+### Public Roadmap
+[Roadmap](Public-Roadmap)  
+### Standalone modes
 [Standalone mode](Standalone-mode)
 ### Blue shark
 [Blue Shark manual](https://github.com/RfidResearchGroup/proxmark3/blob/master/doc/bt_manual_v10.md)
