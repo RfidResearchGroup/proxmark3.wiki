@@ -6,7 +6,7 @@ We have created a label called `public roadmap` for issues to keep track of what
 * Looking getting the device to communicate with sim module in a standalone mode. 
 * Look at oversampling the ADC to get 10bit resolution by removing quantization effects. _Successful_
 * Improve the LF signal demodulation.
-* Add support for FeliCa.
+* [in progress] Add support for FeliCa.
 * Improve iClass key recovery with using device onboard flash memory.
 * Improve LF HITAG2 code to use ADC path
 * Implement HITAG2 known attacks
