@@ -8,7 +8,7 @@ We have created a label called `public roadmap` for issues to keep track of what
 * Improve the LF signal demodulation.
 * [in progress] Add support for FeliCa.
 * Improve iClass key recovery with using device onboard flash memory.
-* Improve LF HITAG2 code to use ADC path
+* [in progress] Improve LF HITAG2 code to use ADC path
 * Implement HITAG2 known attacks
 * Finish frame [API transition](https://github.com/RfidResearchGroup/proxmark3/blob/master/doc/new_frame_format.md#api-transition) to use `SendCommandNG` everywhere
 * Chase compilation warnings, when aggressively enabled especially with clang (this requires first some Makefile pimp-up to ease the choice of compiler and compilation flags)
