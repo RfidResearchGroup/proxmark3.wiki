@@ -35,8 +35,8 @@ We have created a label called `public roadmap` for issues to keep track of what
 * ~~Add ECC signature verification to `hf mfu info`~~
 * ~~"script run e" is broken on 64b platforms~~ Reveng was broken on != WIN32, fixed.
 * ~~Add support for Thinfilm NFC barcodes~~
-* ~~Add a "lf t55xx clone": read t55xx then program another t55xx~~
-
+* ~~Add a `lf t55xx clone` : read t55xx then program another t55xx~~
+* ~~Implemented `hf plot` - from offical repo~~
 ### Further ideas
 * MITM / Relay attacks using two Proxmark3
 * Emulate a smart card with sim module 
