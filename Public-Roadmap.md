@@ -37,6 +37,7 @@ We have created a label called `public roadmap` for issues to keep track of what
 * ~~Add support for Thinfilm NFC barcodes~~
 * ~~Add a `lf t55xx clone` : read t55xx then program another t55xx~~
 * ~~Implemented `hf plot` - from offical repo~~
+* ~~Implemented `hf mf staticnested`~~
 ### Further ideas
 * MITM / Relay attacks using two Proxmark3
 * Emulate a smart card with sim module 
