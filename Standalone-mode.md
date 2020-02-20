@@ -19,17 +19,18 @@ In this repo its even easier than before.  The default standalone mode is LF_SAM
 The following standalone modes is built in this repo.
 
 
-| STANDALONE       	| DESCRIPTION                                            	| AUTHOR                                   	|
-|------------------	|--------------------------------------------------------	|------------------------------------	|
-| LF_SAMYRUN (def) 	| HID26 read/clone/sim                                   	| Samy Kamkar                        	|
-| LF_ICERUN        	| standalone mode skeleton                               	| iceman                             	|
-| LF_PROXBRUTE     	| HID ProxII bruteforce                                  	| Brad Antoniewicz                   	|
-| LF_HIDBRUTE      	| HID corporate 1000 bruteforce                          	| Federico dotta & Maurizio Agazzini 	|
-| HF_YOUNG         	| Mifare sniff/simulation                                	| Craig Young                        	|
-| HF_MATTYRUN      	| Mifare sniff/clone                                     	| Matías A. Ré Medina                	|
-| HF_COLIN         	| Mifare ultra fast sniff/sim/clone                      	| Colin Brigato                      	|
-| HF_BOG           	| 14a sniff with ULC/ULEV1/NTAG auth storing in flashmem 	| Bogito                             	|
-
+| STANDALONE       	| DESCRIPTION  	| AUTHOR |
+|-----------------------|---------------|--------|
+| LF_SAMYRUN (def) 	| HID26 read/clone/sim | Samy Kamkar|
+| LF_ICERUN        	| Standalone mode skeleton | Iceman1001 |
+| LF_PROXBRUTE     	| HID ProxII bruteforce | Brad Antoniewicz |
+| LF_HIDBRUTE      	| HID corporate 1000 bruteforce | Federico dotta & Maurizio Agazzini |
+| LF_ICEHID           	| LF HID / IOprox / AWID / EM4100 collector with storing in flashmem | Iceman1001 |
+| HF_YOUNG         	| Mifare sniff/simulation | Craig Young |
+| HF_MATTYRUN      	| Mifare sniff/clone | Matías A. Ré Medina |
+| HF_COLIN         	| Mifare ultra fast sniff/sim/clone | Colin Brigato |
+| HF_BOG           	| 14a sniff with ULC/ULEV1/NTAG auth with storing in flashmem | Bogito |
+| HF_14ASNIFF           | 14a sniff with storing in flashmem | Michael Farrell |
 
 ## Documentation
 
