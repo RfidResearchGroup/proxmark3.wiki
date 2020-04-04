@@ -9,7 +9,6 @@ We have created a label called `public roadmap` for issues to keep track of what
 * [in progress] Add support for FeliCa.
 * Improve iClass key recovery with using device onboard flash memory.
 * [in progress] Improve LF HITAG2 code to use ADC path
-* Implement HITAG2 known attacks
 * Finish frame [API transition](https://github.com/RfidResearchGroup/proxmark3/blob/master/doc/new_frame_format.md#api-transition) to use `SendCommandNG` everywhere
 * Chase compilation warnings, when aggressively enabled especially with clang (this requires first some Makefile pimp-up to ease the choice of compiler and compilation flags)
 * [in progress] Implement tear-off (cutting abruptly power when an RFID is operating)
@@ -22,7 +21,7 @@ We have created a label called `public roadmap` for issues to keep track of what
 * Support 14a anticollision to detect several tags
 * Forge collision in 14a simulation to simulate several tags at once
 * Support all iso14443a speeds (support also  212 kbit/s, 424 kbit/s, and 848 kbit/s in reader/sim/sniff modes)
-* Support Mifare Desfire Light
+* [in progress] Support Mifare Desfire Light
 * Have some testbed with a bunch of cards to semi-automate regression tests on most of the features
 * LIBPM3 - separate cli /gui from functions, in order to make a libary.  This will help Webgui, gui, cli implementations.
 * Incorporate the amiibo tool into `hf mfu` commands nicely.
@@ -38,6 +37,8 @@ We have created a label called `public roadmap` for issues to keep track of what
 * ~~Add a `lf t55xx clone` : read t55xx then program another t55xx~~
 * ~~Implemented `hf plot` - from offical repo~~
 * ~~Implemented `hf mf staticnested`~~
+* ~~Implement HITAG2 known attacks~~
+
 ### Further ideas
 * MITM / Relay attacks using two Proxmark3
 * Emulate a smart card with sim module 
