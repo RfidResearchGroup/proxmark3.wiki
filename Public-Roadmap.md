@@ -22,12 +22,12 @@ We have created a label called `public roadmap` for issues to keep track of what
 * Forge collision in 14a simulation to simulate several tags at once
 * Support all iso14443a speeds (support also  212 kbit/s, 424 kbit/s, and 848 kbit/s in reader/sim/sniff modes)
 * [in progress] Support Mifare Desfire Light
-* Have some testbed with a bunch of cards to semi-automate regression tests on most of the features
 * LIBPM3 - separate cli /gui from functions, in order to make a libary.  This will help Webgui, gui, cli implementations.
 * Incorporate the amiibo tool into `hf mfu` commands nicely.
 * Implement wipe commands for cards. Like `hf mf wipe` `hf mfu wipe` `hf 14b wipe` `hf 15 wipe` `hf felica wipe`
 
 ### Accomplished stuff
+* ~~Have some testbed with a bunch of cards to semi-automate regression tests on most of the features~~
 * ~~MAKE INSTALL -  enable easyness for package installers / maintainers on pentoo / kali / nethunter to ship proxmark3 binaries~~
 * ~~Fix reflashing with images > 256k. Current only way is with a JTAG programmer~~
 * ~~Refactor `fileutil` out of `loclass` as it's used elsewhere as well~~
