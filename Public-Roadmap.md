@@ -1,6 +1,6 @@
 There is a need to have a roadmap,  where people who wants to contribute can get an easy overview of vision and functions that needs some fix'in. 
 
-We have created a label called `public roadmap` for issues to keep track of what we think is great stuff.
+If you have and idea of a feature,  do look at the [wishlist](Wishlist) 
 
 ### Great stuff
 * Looking getting the device to communicate with sim module in a standalone mode. 
@@ -39,11 +39,6 @@ We have created a label called `public roadmap` for issues to keep track of what
 * ~~Implemented `hf mf staticnested`~~
 * ~~Implement HITAG2 known attacks~~
 * ~~Makefile pimp-up to ease the choice of compiler and compilation flags~~
-
-### Further ideas
-* MITM / Relay attacks using two Proxmark3
-* Emulate a smart card with sim module 
-* Project Walrus support
 
 ### Further hardware improvements
 * Long range antennas
