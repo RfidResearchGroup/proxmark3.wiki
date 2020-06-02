@@ -1,7 +1,8 @@
 ### RRG / Iceman Proxmark3
 [Home](Home)  
-### Public Roadmap
+### Future
 [Roadmap](Public-Roadmap)  
+[Wishlist](Wishlist)
 ### Standalone modes
 [Standalone mode](Standalone-mode)
 ### Blue shark
