@@ -30,6 +30,7 @@ The following standalone modes is built in this repo.
 | LF_PROXBRUTE   | HID ProxII bruteforce | Brad Antoniewicz ||
 | LF_SAMYRUN     | HID26 read/clone/sim | Samy Kamkar||
 | HF_14ASNIFF    | 14a sniff with to flashmem | Michael Farrell |x|
+| HF_AVEFUL      | Mifare Ultralight read/simulation | Ave Ozkal ||
 | HF_BOG         | 14a sniff with ULC/ULEV1/NTAG auth to flashmem | Bogito |x|
 | HF_COLIN       | Mifare ultra fast sniff/sim/clone to flashmem | Colin Brigato |x|
 | HF_LEGIC       | Read/simulate Legic Prime tags to flashmem | Stefanie Hofmann & Uli Heilmeier |x|
