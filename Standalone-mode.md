@@ -13,7 +13,7 @@ All standalone modes uses this differently and is hard to find out what is what.
 You can implement your own mode or you can use others already implemented modes.
 
 For any iceman based repo the current most popular public standalone modes is quite easy to compile and install.
-In this repo its even easier than before.  The default standalone mode is LF_SAMYRUN,  which gives READ/SIM of LF HID26 tags.
+In this repo its even easier than before.  The default standalone mode is HF_MSDSAL.
 
 ## Built in support
 The following standalone modes is built in this repo.
