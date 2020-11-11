@@ -34,7 +34,7 @@ The following standalone modes is built in this repo.
 | HF_BOG         | HF 14a sniff with ULC/ULEV1/NTAG auth to flashmem | Bogito |No|
 | HF_COLIN       | MIFARE ultra fast sniff/sim/clone to flashmem | Colin Brigato |No|
 | HF_ICECLASS    | iCLASS 4-1 mode  sim/read & dump/loclass/glitch & config to flashmem | Iceman1001 |No|
-| HF_LEGIC       | Read/simulate Legic Prime tags (RDV4: + save to flashmem) | Stefanie Hofmann & Uli Heilmeier |Partial|
+| HF_LEGIC       | Read/simulate Legic Prime tags (RDV4: + save to flashmem) | Stefanie Hofmann & Uli Heilmeier |Partially|
 | HF_MATTYRUN    | MIFARE sniff/clone | Matías A. Ré Medina |Yes|
 | HF_MSDSAL (def)| Read and emulate MSD Visa cards | Salvador Mendoza |Yes|
 | HF_YOUNG       | MIFARE sniff/simulation | Craig Young |Yes|
