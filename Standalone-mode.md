@@ -73,6 +73,8 @@ A forum user [detailed some modes](http://www.proxmark.org/forum/viewtopic.php?p
 
 The user Tinker wrote a [blogpost about badge cloning by Tinker](https://www.tinker.sh/badge-cloning-clone-hid-prox-with-proxmark3-rvd4/).
 
+A twitter user [@quentynblog](https://twitter.com/quentynblog) made a nice video about the [ST rothult standalone mode](https://www.youtube.com/watch?v=Q08qhJ3TOM8).
+
 # Development
 
 If you want to write and implement your own standalone mode,  the best starting point is to read and understand the [readme document found here](https://github.com/RfidResearchGroup/proxmark3/tree/master/armsrc/Standalone/readme.md).
