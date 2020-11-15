@@ -73,7 +73,10 @@ A forum user [detailed some modes](http://www.proxmark.org/forum/viewtopic.php?p
 
 The user [@Tinker](https://twitter.com/TinkerSec) wrote a [blogpost about badge cloning by Tinker](https://www.tinker.sh/badge-cloning-clone-hid-prox-with-proxmark3-rvd4/).
 
-The user [@quentynblog](https://twitter.com/quentynblog) made a nice video about the [ST rothult standalone mode](https://www.youtube.com/watch?v=Q08qhJ3TOM8).
+Iceman, [@herrmann1001](https://twitter.com/herrmann1001), made a walkthru of the [HF legic standalone mode](https://youtu.be/dO5t3nT7CVM) and [HF iceclass standalone mode](https://youtu.be/w_1GnAscNIU).
+
+
+The user [@quentynblog](https://twitter.com/quentynblog) made a nice video about the [HF ST rothult standalone mode](https://www.youtube.com/watch?v=Q08qhJ3TOM8).
 
 # Development
 
