@@ -65,15 +65,15 @@ After changing your standalone mode, don't forget to build and flash the code to
 
 Some community efforts has been done to document these.
 
-Hacker warehouse did a nice [video on youtube](https://www.youtube.com/watch?v=W22juSqhJSA).
+[@Hacker warehouse](https://twitter.com/hackerwarehouse) did a nice [video on youtube](https://www.youtube.com/watch?v=W22juSqhJSA).
 
 Troy also has a nice [image of the leds for LF SAMY_RUN](https://twitter.com/waveguyd/status/1051546698500067328).
 
 A forum user [detailed some modes](http://www.proxmark.org/forum/viewtopic.php?pid=9438#p9438).
 
-The user Tinker wrote a [blogpost about badge cloning by Tinker](https://www.tinker.sh/badge-cloning-clone-hid-prox-with-proxmark3-rvd4/).
+The user [@Tinker](https://twitter.com/TinkerSec) wrote a [blogpost about badge cloning by Tinker](https://www.tinker.sh/badge-cloning-clone-hid-prox-with-proxmark3-rvd4/).
 
-A twitter user [@quentynblog](https://twitter.com/quentynblog) made a nice video about the [ST rothult standalone mode](https://www.youtube.com/watch?v=Q08qhJ3TOM8).
+The user [@quentynblog](https://twitter.com/quentynblog) made a nice video about the [ST rothult standalone mode](https://www.youtube.com/watch?v=Q08qhJ3TOM8).
 
 # Development
 
