@@ -9,4 +9,4 @@ You can edit and enter a line below.  For discussions about your idea, we urge y
 * MITM / Relay attacks using two Proxmark3
 * Emulate a smart card with sim module 
 * Project Walrus support
-
+* Adding ISO 15693 - dual sub carrier support 
