@@ -99,5 +99,5 @@ Some members of our community have produced text and video walk-throughs of thes
 * [@Hacker warehouse](https://twitter.com/hackerwarehouse) did a nice [video on youtube](https://www.youtube.com/watch?v=W22juSqhJSA).
 * Troy also has a nice [image of the leds for LF_SAMYRUN](https://twitter.com/waveguyd/status/1051546698500067328).
 * [TinkerSec](https://twitter.com/TinkerSec) [blogged about HID Prox badge cloning](https://www.tinker.sh/badge-cloning-clone-hid-prox-with-proxmark3-rvd4/).
-* [Iceman](https://twitter.com/herrmann1001), made [walk-through videos of the HF_LEGIC](https://youtu.be/dO5t3nT7CVM) and [HF_ICECLASS](https://youtu.be/w_1GnAscNIU) modules.
+* [Iceman](https://twitter.com/herrmann1001) made [walk-through videos of the HF_LEGIC](https://youtu.be/dO5t3nT7CVM) and [HF_ICECLASS](https://youtu.be/w_1GnAscNIU) modules.
 * [quentynblog](https://twitter.com/quentynblog) made [a video about the HF_TCPRST (IKEA Rothult) standalone module](https://www.youtube.com/watch?v=Q08qhJ3TOM8).
