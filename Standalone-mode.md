@@ -24,26 +24,47 @@ In this repo its even easier than before. The default standalone mode is `HF_MSD
 
 Table of built-in standalone modes:
 
-| STANDALONE     | DESCRIPTION  | AUTHOR | DEVICE TARGET|
+| Module     | Description  | Author | Device target |
 |----------------|---------------|--------|-----------|
-| LF_SKELETON    | Standalone mode skeleton | Iceman1001 |All|
-| LF_EM4100EMUL  | Simulate predefined EM4100 tags | Artyom Gnatyuk |All|
-| LF_EM4100RSWB  | Read/simulate/brute/clone EM4100 tags| Monster1024 |All|
-| LF_EM4100RWC   | Read/simulate/clone EM4100 tags| Artyom Gnatyuk |All|
-| LF_HIDBRUTE    | HID corporate 1000 bruteforce | Federico dotta & Maurizio Agazzini |All|
-| LF_ICEHID      | LF HID / IOprox / AWID / EM4100 collector to flashmem | Iceman1001 |RDV4|
-| LF_PROXBRUTE   | HID ProxII bruteforce | Brad Antoniewicz |All|
-| LF_SAMYRUN     | HID26 read/clone/sim | Samy Kamkar|All|
-| HF_14ASNIFF    | HF 14a sniff to flashmem | Michael Farrell |RDV4|
-| HF_AVEFUL      | MIFARE Ultralight read/simulation | Ave Ozkal |All|
-| HF_BOG         | HF 14a sniff ULC/ULEV1/NTAG auth to flashmem | Bogito |RDV4|
-| HF_COLIN       | MIFARE ultra fast sniff/sim/clone to flashmem | Colin Brigato |RDV4|
-| HF_ICECLASS    | iCLASS 4-1 mode  sim/read & dump/loclass/glitch & config to flashmem | Iceman1001 |RDV4|
-| HF_LEGIC       | Read/simulate Legic Prime tags (RDV4: + save to flashmem) | Stefanie Hofmann & Uli Heilmeier |All / RDV4 *|
-| HF_MATTYRUN    | MIFARE sniff/clone | Matías A. Ré Medina |All|
-| HF_MSDSAL (def)| Read and emulate MSD Visa cards | Salvador Mendoza |All|
-| HF_TCPRST      | IKEA Rothult ST25TA, Standalone Master Key Dump/Emulation | Nick Draffen |Yes|
-| HF_YOUNG       | MIFARE sniff/simulation | Craig Young |Yes|
+| [LF_SKELETON][]    | Standalone mode skeleton | Iceman1001 |All|
+| [LF_EM4100EMUL][]  | Simulate predefined EM4100 tags | Artyom Gnatyuk |All|
+| [LF_EM4100RSWB][]  | Read/simulate/brute/clone EM4100 tags| Monster1024 |All|
+| [LF_EM4100RWC][]   | Read/simulate/clone EM4100 tags| Artyom Gnatyuk |All|
+| [LF_HIDBRUTE][]    | HID corporate 1000 bruteforce | Federico dotta & Maurizio Agazzini |All|
+| [LF_ICEHID][]      | LF HID / IOprox / AWID / EM4100 collector to flashmem | Iceman1001 |RDV4|
+| [LF_PROXBRUTE][]   | HID ProxII bruteforce | Brad Antoniewicz |All|
+| [LF_SAMYRUN][]     | HID26 read/clone/sim | Samy Kamkar|All|
+| [HF_14ASNIFF][]    | HF 14a sniff to flashmem | Michael Farrell |RDV4|
+| [HF_AVEFUL][]      | MIFARE Ultralight read/simulation | Ave Ozkal |All|
+| [HF_BOG][]         | HF 14a sniff ULC/ULEV1/NTAG auth to flashmem | Bogito |RDV4|
+| [HF_COLIN][]       | MIFARE ultra fast sniff/sim/clone to flashmem | Colin Brigato |RDV4|
+| [HF_ICECLASS][]    | iCLASS 4-1 mode  sim/read & dump/loclass/glitch & config to flashmem | Iceman1001 |RDV4|
+| [HF_LEGIC][]       | Read/simulate Legic Prime tags (RDV4: + save to flashmem) | Stefanie Hofmann & Uli Heilmeier |All / RDV4 *|
+| [HF_MATTYRUN][]    | MIFARE sniff/clone | Matías A. Ré Medina |All|
+| [HF_MSDSAL][]      | **(default)** Read and emulate MSD Visa cards | Salvador Mendoza |All|
+| [HF_TCPRST][]      | IKEA Rothult ST25TA, Standalone Master Key Dump/Emulation | Nick Draffen |Yes|
+| [HF_YOUNG][]       | MIFARE sniff/simulation | Craig Young |Yes|
+
+[LF_SKELETON]: https://github.com/RfidResearchGroup/proxmark3/blob/master/armsrc/Standalone/lf_skeleton.c
+[LF_EM4100EMUL]: https://github.com/RfidResearchGroup/proxmark3/blob/master/armsrc/Standalone/lf_em4100emul.c
+[LF_EM4100RSWB]: https://github.com/RfidResearchGroup/proxmark3/blob/master/armsrc/Standalone/lf_em4100rswb.c
+[LF_EM4100RWC]: https://github.com/RfidResearchGroup/proxmark3/blob/master/armsrc/Standalone/lf_em4100rwc.c
+[LF_HIDBRUTE]: https://github.com/RfidResearchGroup/proxmark3/blob/master/armsrc/Standalone/lf_hidbrute.c
+[LF_ICEHID]: https://github.com/RfidResearchGroup/proxmark3/blob/master/armsrc/Standalone/lf_icehid.c
+[LF_PROXBRUTE]: https://github.com/RfidResearchGroup/proxmark3/blob/master/armsrc/Standalone/lf_proxbrute.c
+[LF_SAMYRUN]: https://github.com/RfidResearchGroup/proxmark3/blob/master/armsrc/Standalone/lf_samyrun.c
+[LF_THAREXDE]: https://github.com/RfidResearchGroup/proxmark3/blob/master/armsrc/Standalone/lf_tharexde.c
+[HF_14ASNIFF]: https://github.com/RfidResearchGroup/proxmark3/blob/master/armsrc/Standalone/hf_14asniff.c
+[HF_AVEFUL]: https://github.com/RfidResearchGroup/proxmark3/blob/master/armsrc/Standalone/hf_aveful.c
+[HF_BOG]: https://github.com/RfidResearchGroup/proxmark3/blob/master/armsrc/Standalone/hf_bog.c
+[HF_COLIN]: https://github.com/RfidResearchGroup/proxmark3/blob/master/armsrc/Standalone/hf_colin.c
+[HF_CRAFTBYTE]: https://github.com/RfidResearchGroup/proxmark3/blob/master/armsrc/Standalone/hf_craftbyte.c
+[HF_ICECLASS]: https://github.com/RfidResearchGroup/proxmark3/blob/master/armsrc/Standalone/hf_iceclass.c
+[HF_LEGIC]: https://github.com/RfidResearchGroup/proxmark3/blob/master/armsrc/Standalone/hf_legic.c
+[HF_MATTYRUN]: https://github.com/RfidResearchGroup/proxmark3/blob/master/armsrc/Standalone/hf_mattyrun.c
+[HF_MSDSAL]: https://github.com/RfidResearchGroup/proxmark3/blob/master/armsrc/Standalone/hf_msdsal.c
+[HF_TCPRST]: https://github.com/RfidResearchGroup/proxmark3/blob/master/armsrc/Standalone/hf_tcprst.c
+[HF_YOUNG]: https://github.com/RfidResearchGroup/proxmark3/blob/master/armsrc/Standalone/hf_young.c
 
 **Warning:** some standalone modes takes advantage of RDV4 specific features, which may not work on non-RDV4 devices. You will most likely need to read the source code to understand what is supported.
 
