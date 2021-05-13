@@ -44,6 +44,7 @@ Table of built-in standalone modes:
 | [HF_MSDSAL][]      | **(default)** Read and emulate MSD Visa cards | Salvador Mendoza |All|
 | [HF_TCPRST][]      | IKEA Rothult ST25TA, Standalone Master Key Dump/Emulation | Nick Draffen |Yes|
 | [HF_YOUNG][]       | MIFARE sniff/simulation | Craig Young |Yes|
+| [HF_CRAFTBYTE][]   | 14a UID read and emulate | Anze Jensterle |All|
 
 [LF_SKELETON]: https://github.com/RfidResearchGroup/proxmark3/blob/master/armsrc/Standalone/lf_skeleton.c
 [LF_EM4100EMUL]: https://github.com/RfidResearchGroup/proxmark3/blob/master/armsrc/Standalone/lf_em4100emul.c
