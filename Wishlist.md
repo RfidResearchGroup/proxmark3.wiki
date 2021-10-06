@@ -20,3 +20,4 @@ You can edit and enter a line below.  For discussions about your idea, we urge y
   * -v extra feedback for power users
   * brief mode - minimal extra words, maybe delimited feedback
 * Extremely user-friendly scripts to handle build environment dependency checks and installs
+* Emulate a Mifare Card with customizable Tag/Reader nonces.
