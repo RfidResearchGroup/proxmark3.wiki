@@ -38,6 +38,7 @@ Table of built-in standalone modes:
 | [LF_SKELETON][]    | Standalone mode skeleton | Iceman1001 |All|
 | [LF_THAREXDE][]    | LF EM4x50 simulator/read standalone mode  | tharexde |RDV4|
 | [HF_14ASNIFF][]    | HF 14a sniff to flashmem | Michael Farrell |RDV4|
+| [HF_14SNIFF][]     | HF 15693 sniff to flashmem | Nathan Glaser |RDV4|
 | [HF_AVEFUL][]      | MIFARE Ultralight read/simulation | Ave Ozkal |All|
 | [HF_BOG][]         | HF 14a sniff ULC/ULEV1/NTAG auth to flashmem | Bogito |RDV4|
 | [HF_CRAFTBYTE][]   | UID stealer - Emulates scanned 14a UID  | Anze Jensterle |All|
