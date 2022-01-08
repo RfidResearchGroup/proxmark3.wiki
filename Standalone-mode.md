@@ -20,7 +20,7 @@ All standalone modes use this differently, and it is hard to figure out what is 
 
 For any iceman based repo the current most popular public standalone modes is quite easy to compile and install.
 
-In this repo its even easier than before. The default standalone mode is `HF_MSDSAL`.
+In this repo its even easier than before. The default standalone mode is `LF_SAMYRUN`.
 
 Table of built-in standalone modes:
 
