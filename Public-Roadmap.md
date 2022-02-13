@@ -3,6 +3,7 @@ If you have and idea of a feature, do look at the [wishlist](Wishlist)
 
 # Great stuff
 
+* [in progress] Adding ISO 15693 - dual sub carrier support 
 * Look at oversampling the ADC to get 10bit resolution by removing quantization effects. _Successful_
 * Improve the LF signal demodulation.
 * [in progress] Add support for FeliCa.
