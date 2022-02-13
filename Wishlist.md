@@ -9,7 +9,6 @@ You can edit and enter a line below.  For discussions about your idea, we urge y
 * MITM / Relay attacks using two Proxmark3
 * Emulate a smart card with sim module 
 * Project Walrus support
-* Adding ISO 15693 - dual sub carrier support 
 * Speed up brute force attacks by comparing differences in response waves rather than strictly decoding (Iceman's idea - I think I recalled this one correctly, but feel free to correct)
 * Destructive brute force attacks (attempt to change data, then go back every X attempts and see if it changed)
   * May be useful in cases where multiple tags are suspected to have the same password and the data on one can be sacrificed
