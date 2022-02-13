@@ -5,8 +5,6 @@
 [Wishlist](Wishlist)
 ### Standalone modes
 [Standalone mode](Standalone-mode)
-#### JTAG Tools
-[Tools](Tools)
 #### Commands help
 [More cheat sheets](More-cheat-sheets)
 #### Signal processing
