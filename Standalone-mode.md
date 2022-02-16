@@ -46,6 +46,7 @@ Table of built-in standalone modes:
 | [HF_CRAFTBYTE][]   | UID stealer - Emulates scanned 14a UID  | Anze Jensterle |All|
 | [HF_ICECLASS][]    | iCLASS 4-1 mode  sim/read & dump/loclass/glitch & config to flashmem | Iceman1001 |RDV4|
 | [HF_LEGIC][]       | Read/simulate Legic Prime tags (RDV4: + save to flashmem) | Stefanie Hofmann & Uli Heilmeier |All / RDV4 *|
+| [HF_LEGICSIM][]    | Simulate Legic Prime tags | Uli Heilmeier |RDV4|
 | [HF_MATTYRUN][]    | MIFARE sniff/clone | Matías A. Ré Medina |All|
 | [HF_MFCSIM][]      | MIFARE Classic simulate | Ray Lee |RDV4|
 | [HF_MSDSAL][]      | **(default)** Read and emulate MSD Visa cards | Salvador Mendoza |All|
@@ -74,6 +75,7 @@ Table of built-in standalone modes:
 [HF_CRAFTBYTE]: https://github.com/RfidResearchGroup/proxmark3/blob/master/armsrc/Standalone/hf_craftbyte.c
 [HF_ICECLASS]: https://github.com/RfidResearchGroup/proxmark3/blob/master/armsrc/Standalone/hf_iceclass.c
 [HF_LEGIC]: https://github.com/RfidResearchGroup/proxmark3/blob/master/armsrc/Standalone/hf_legic.c
+[HF_LEGICSIM]: https://github.com/RfidResearchGroup/proxmark3/blob/master/armsrc/Standalone/hf_legicsim.c
 [HF_MATTYRUN]: https://github.com/RfidResearchGroup/proxmark3/blob/master/armsrc/Standalone/hf_mattyrun.c
 [HF_MFCSIM]:  https://github.com/RfidResearchGroup/proxmark3/blob/master/armsrc/Standalone/hf_mfcsim.c
 [HF_MSDSAL]: https://github.com/RfidResearchGroup/proxmark3/blob/master/armsrc/Standalone/hf_msdsal.c
