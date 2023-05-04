@@ -33,6 +33,7 @@ Table of built-in standalone modes:
 | [LF_HIDBRUTE][]    | HID corporate 1000 bruteforce | Federico dotta & Maurizio Agazzini |All|
 | [LF_HIDFCBRUTE][]  | HID Facility Code bruteforce | ss23|RDV4|
 | [LF_ICEHID][]      | LF HID / IOprox / AWID / EM4100 collector to flashmem | Iceman1001 |RDV4|
+| [LF_MULTIHID][]    | LF HID 26 Bit (H1031) multi simulator | Shain Lakin |All|
 | [LF_NEXID][]       | Nexwatch credentials detection mode | jrjgjk & Zolorah |RDV4|
 | [LF_PROXBRUTE][]   | HID ProxII bruteforce | Brad Antoniewicz |All|
 | [LF_SAMYRUN][]     | HID26 read/clone/sim | Samy Kamkar |All|
@@ -62,6 +63,7 @@ Table of built-in standalone modes:
 [LF_EM4100RWC]: https://github.com/RfidResearchGroup/proxmark3/blob/master/armsrc/Standalone/lf_em4100rwc.c
 [LF_HIDBRUTE]: https://github.com/RfidResearchGroup/proxmark3/blob/master/armsrc/Standalone/lf_hidbrute.c
 [LF_HIDFCBRUTE]: https://github.com/RfidResearchGroup/proxmark3/blob/master/armsrc/Standalone/lf_hidfcbrute.c
+[LF_MULTIHID]: https://github.com/RfidResearchGroup/proxmark3/blob/master/armsrc/Standalone/lf_multihid.c
 [LF_NEXID]:  https://github.com/RfidResearchGroup/proxmark3/blob/master/armsrc/Standalone/lf_nexid.c
 [LF_ICEHID]: https://github.com/RfidResearchGroup/proxmark3/blob/master/armsrc/Standalone/lf_icehid.c
 [LF_PROXBRUTE]: https://github.com/RfidResearchGroup/proxmark3/blob/master/armsrc/Standalone/lf_proxbrute.c
