@@ -34,7 +34,7 @@ Table of built-in standalone modes:
 | [LF_HIDFCBRUTE][]  | HID Facility Code bruteforce | ss23|RDV4|
 | [LF_ICEHID][]      | LF HID / IOprox / AWID / EM4100 collector to flashmem | Iceman1001 |RDV4|
 | [LF_MULTIHID][]    | LF HID 26 Bit (H1031) multi simulator | Shain Lakin |All|
-| [LF_NEDAP_SIM][]   | LF Nedap ID simple simulator | Benjamin Deploy Gentilkiwi |All|
+| [LF_NEDAP_SIM][]   | LF Nedap ID simple simulator | Benjamin `gentilkiwi` DELPY |All|
 | [LF_NEXID][]       | Nexwatch credentials detection mode | jrjgjk & Zolorah |RDV4|
 | [LF_PROXBRUTE][]   | HID ProxII bruteforce | Brad Antoniewicz |All|
 | [LF_PROX2BRUTE][]  | HID ProxII bruteforce v2 | Yann Gascuel |All|
