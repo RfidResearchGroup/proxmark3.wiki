@@ -3,7 +3,6 @@ If you have and idea of a feature, do look at the [wishlist](Wishlist)
 
 # Great stuff
 
-* [in progress] Adding ISO 15693 - dual sub carrier support 
 * Look at oversampling the ADC to get 10bit resolution by removing quantization effects. _Successful_
 * Improve the LF signal demodulation.
 * [in progress] Add support for FeliCa.
@@ -22,6 +21,7 @@ If you have and idea of a feature, do look at the [wishlist](Wishlist)
 * [in progress] Implement wipe commands for cards. Like `hf mf wipe` (done)  `hf mfu wipe` `hf 14b wipe` `hf 15 wipe` `hf felica wipe`
 
 ### Accomplished stuff
+* ~~Adding ISO 15693 - dual sub carrier support~~ 
 * ~~Have some testbed with a bunch of cards to semi-automate regression tests on most of the features~~
 * ~~MAKE INSTALL -  enable easyness for package installers / maintainers on pentoo / kali / nethunter to ship proxmark3 binaries~~
 * ~~Fix reflashing with images > 256k. Current only way is with a JTAG programmer~~
