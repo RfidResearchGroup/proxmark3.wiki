@@ -46,6 +46,7 @@ Table of built-in standalone modes:
 | [HF_15SNIFF][]     | HF 15693 sniff to flashmem | Nathan Glaser |RDV4|
 | [HF_AVEFUL][]      | MIFARE Ultralight read/simulation | Ave Ozkal |All|
 | [HF_BOG][]         | HF 14a sniff ULC/ULEV1/NTAG auth to flashmem | Bogito |RDV4|
+| [HF_CARDHOPPER][]  | Relay 14a protocols over long distances (w/ IP backbone) | Sam Haskins |RDV4|
 | [HF_COLIN][]       | MIFARE ultra fast sniff/sim/clone to flashmem | Colin Brigato |RDV4|
 | [HF_CRAFTBYTE][]   | UID stealer - Emulates scanned 14a UID  | Anze Jensterle |All|
 | [HF_ICECLASS][]    | iCLASS 4-1 mode  sim/read & dump/loclass/glitch & config to flashmem | Iceman1001 |RDV4|
