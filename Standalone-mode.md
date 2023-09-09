@@ -81,7 +81,7 @@ Table of built-in standalone modes:
 [HF_15SNIFF]: https://github.com/RfidResearchGroup/proxmark3/blob/master/armsrc/Standalone/hf_15sniff.c
 [HF_AVEFUL]: https://github.com/RfidResearchGroup/proxmark3/blob/master/armsrc/Standalone/hf_aveful.c
 [HF_BOG]: https://github.com/RfidResearchGroup/proxmark3/blob/master/armsrc/Standalone/hf_bog.c
-[HF_CARDHOPPER]: https://github.com/RfidResearchGroup/proxmark3/blob/master/armsrc/Standalone/hf_cardhoppper.c
+[HF_CARDHOPPER]: https://github.com/RfidResearchGroup/proxmark3/blob/master/armsrc/Standalone/hf_cardhopper.c
 [HF_COLIN]: https://github.com/RfidResearchGroup/proxmark3/blob/master/armsrc/Standalone/hf_colin.c
 [HF_CRAFTBYTE]: https://github.com/RfidResearchGroup/proxmark3/blob/master/armsrc/Standalone/hf_craftbyte.c
 [HF_ICECLASS]: https://github.com/RfidResearchGroup/proxmark3/blob/master/armsrc/Standalone/hf_iceclass.c
